@@ -1,5 +1,11 @@
 # @floating-ui/dom
 
+## 1.7.7
+
+### Patch Changes
+
+- fix: remove redundant passive options from scroll listeners
+
 ## 1.7.6
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @floating-ui/react
 
+## 0.27.20
+
+### Patch Changes
+
+- fix: remove redundant passive options from scroll listeners
+- Update dependencies: `@floating-ui/react-dom@2.1.9`
+
 ## 0.27.19
 
 ### Patch Changes
